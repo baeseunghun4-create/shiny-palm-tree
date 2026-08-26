@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>오늘의 기분 테스트</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h1>오늘의 기분 테스트 🌈</h1>
+    <p class="subtitle">이름을 입력하고 오늘의 기분을 선택해보세요!</p>
+
+    <!-- 1. 이름 입력 기능 -->
+    <div class="section">
+      <label for="nameInput">이름을 입력해주세요</label>
+      <input type="text" id="nameInput" placeholder="예: 민수">
+      <p id="nameWarning" class="warning"></p>
+    </div>
+
+    <!-- 2. 기분 선택 기능 -->
+    <div class="section">
+      <p class="section-title">오늘의 기분은?</p>
+      <div class="mood-buttons">
+        <button class="mood-btn" data-mood="행복" data-emoji="😊">😊<br>행복</button>
+        <button class="mood-btn" data-mood="보통" data-emoji="😐">😐<br>보통</button>
+        <button class="mood-btn" data-mood="슬픔" data-emoji="😢">😢<br>슬픔</button>
+        <button class="mood-btn" data-mood="화남" data-emoji="😡">😡<br>화남</button>
+      </div>
+      <p id="moodResult" class="result"></p>
+    </div>
+
+    <!-- 3. 오늘의 한마디 기능 -->
+    <div class="section">
+      <button id="quoteBtn" class="quote-btn">오늘의 한마디 ✨</button>
+      <p id="quoteResult" class="result"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
